@@ -13,7 +13,7 @@ ABOUT = ("11 Claude skills that find the rarest Pokémon card drops, track where
          "your yes.")
 # skills that can lead to money moving carry the safety rule
 MONEY_PATH = ["card-snipe", "card-resale", "card-budget", "card-stock", "card-ship"]
-REPO = "https://github.com/Jakeschincariol/card-skill"
+REPO = "https://github.com/Gspoon19/card-skill"
 
 
 def frontmatter(path):
@@ -147,7 +147,7 @@ class Repo(unittest.TestCase):
         self.assertTrue(readme.startswith("# The Card skill"))
         for line in (ABOUT,
                      REPO + " install skill",
-                     "/plugin marketplace add Jakeschincariol/card-skill",
+                     "/plugin marketplace add Gspoon19/card-skill",
                      "/plugin install card-skill@card-skill",
                      "## Fine print",
                      "Not financial advice",

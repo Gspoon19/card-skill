@@ -21,7 +21,7 @@ tricks, no queue tricks, one account, the store's limits.
 Paste this into Claude:
 
 ```
-https://github.com/Jakeschincariol/card-skill
+https://github.com/Gspoon19/card-skill
 
 install skill
 ```
@@ -29,7 +29,7 @@ install skill
 Or as a plugin, in Claude Code:
 
 ```
-/plugin marketplace add Jakeschincariol/card-skill
+/plugin marketplace add Gspoon19/card-skill
 /plugin install card-skill@card-skill
 ```
 
@@ -38,7 +38,7 @@ Claude Code namespaces plugin skills, so installed as a plugin they show up as
 `/card-scout`:
 
 ```bash
-git clone https://github.com/Jakeschincariol/card-skill.git
+git clone https://github.com/Gspoon19/card-skill.git
 cp -r card-skill/card-* ~/.claude/skills/
 ```
 
@@ -206,4 +206,5 @@ card-budget/   SKILL.md, budget.py, config.example.json
 tests/         unittest suite + offline fixtures
 ```
 
-MIT. Made by [Jake Schincariol](https://opusjake.ai).
+MIT. Made by [Jake Schincariol](https://opusjake.ai). This copy is a fork of
+[Jakeschincariol/card-skill](https://github.com/Jakeschincariol/card-skill).
